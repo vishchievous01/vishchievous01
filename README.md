@@ -2,8 +2,7 @@
 🔐 EC-Council Certified SOC Analyst | Blue team focus, red team fundamentals  
 🎓 BCA, University of Kerala (2023) 
 🧪 Building **ThreatProfile** (threat intel aggregator) & **PenToolKit** (pentest toolkit)  
-🌍 Kerala, India — open to Bangalore, UAE, and the EU (Germany, Netherlands)  
-🇩🇪 Learning German (A1) for EU relocation  
+🌍 Kerala, India  
 📫 vishnupv382001@gmail.com
 
 ## 🌐 Socials:
